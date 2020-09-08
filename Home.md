@@ -1,7 +1,5 @@
 # Sergei Shapka
 
-[This CV link](https://bitbucket.org/skynowa/mycv/wiki/Home)
-
 ## Personal Information
 
     Gender:         Male
@@ -138,7 +136,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
 
 ## Open source projects
 
-**xLib** ([https://bitbucket.org/skynowa/xlib/overview](https://bitbucket.org/skynowa/xlib/overview))
+**xLib** ([https://github.com/skynowa/xLib](https://github.com/skynowa/xLib))
 
     Platforms: Windows, Linux, FreeBSD, Android, Mac OS X
 
