@@ -134,7 +134,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
 
 10+ years of commercial development experience
 
-## Open source projects
+## Pet projects
 
 **xLib** ([https://github.com/skynowa/xLib](https://github.com/skynowa/xLib))
 
@@ -154,6 +154,8 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
       - unit testing (test manager, unit tests)
 
 **xAnalyzer** ([https://github.com/skynowa/xAnalyzer](https://github.com/skynowa/xAnalyzer))
+
+    C++ Static Analyzer Wrapper
 
 ## Foreign Languages
 
