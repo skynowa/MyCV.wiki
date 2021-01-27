@@ -109,7 +109,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
     - CUDA (thrust)
     - Android NDK
     - Unit testing (GTest, CppTest) and TDD
-    - Experience with build (Make, CMake, CPack, GCC, MinGW, Clang, pkg-config),
+    - Experience with build (Make, CMake, CPack, GCC, MinGW, Clang, pkg-config, vcpkg),
       debugging toolchains (GDB, DDD, gprof)
     - Static code analyzers (Cppcheck, Clang-Tidy, PVS-Studio, Dr.Memory)
     - Distribution packages (RPM, DEB, NSIS, archive, OSX bundle)
