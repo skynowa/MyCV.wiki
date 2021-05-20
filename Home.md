@@ -26,7 +26,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
 
     Responsibilities:
       - implement site modules, services, WEB APIs
-      - develop internal C++ library (filesystem, MySQL, CURL, Redis, RabbitMQ, REST API wrappers)
+      - develop internal C++ library (filesystem, MySQL, CURL, Redis, REST API wrappers)
       - porting FreeBSD to Linux x86_64 code
       - static code analyzers, Git hooks
       - scripting (bash, python, make, CMake, JS)
@@ -93,7 +93,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
 ## Professional Skills
 
     - C/C++ (C99, C++03/11/14/17)
-    - OOP, OOD principles
+    - OOP principles
     - Cross-platform development
     - Knowledge of STL, POSIX, BSD Sockets
     - Knowledge of internet protocols (TCP, UDP, HTTP, POP3, SMTP, CGI, SSH2)
