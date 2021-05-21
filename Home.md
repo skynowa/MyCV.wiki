@@ -118,8 +118,6 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
     - Bash, Python scripting
     - Experience with Unix environments: FreeBSD, Red Hat/CentOS, Debian/Ubuntu, Solaris,
       Android
-    - Experience in writing development support tools such as parsers, profilers,
-      automated testing frameworks etc
     - Writing documentation (Doxygen, Markdown)
 
 ## Tools
