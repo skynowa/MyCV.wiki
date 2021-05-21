@@ -93,12 +93,11 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
 ## Professional Skills
 
     - C/C++ (C99, C++03/11/14/17)
-    - OOP principles
+    - OOP, OOD principles
     - Cross-platform development
     - Knowledge of STL, POSIX, BSD Sockets
     - Knowledge of internet protocols (TCP, UDP, HTTP, POP3, SMTP, CGI, SSH2)
     - WEB services (SOAP, REST)
-    - Message brokers (RabbitMQ)
     - Libraries Boost (Asio, Thread), libevent, cURL, OpenSSL
     - Experience with IPC, multithreading, daemons, signals, networking,
       asynchronous communications, filesystem events
@@ -107,7 +106,6 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
     - Experience in porting applications 32bit/64bit, Unix/Windows platforms
     - Development using Qt 4/5 (core, widgets, database, network, IPC, MT, serial ports)
     - CUDA (thrust)
-    - Android NDK
     - Unit testing (GTest, CppTest) and TDD
     - Experience with build (Make, CMake, CPack, GCC, MinGW, Clang, pkg-config, vcpkg),
       debugging toolchains (GDB, DDD, gprof)
