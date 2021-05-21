@@ -60,7 +60,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
     Projects:
       - Administrative CMS for DB (Qt, Boost, MySQL), reports
       - CGI scripts (ANSI C99, STL, cURL, PCRE, OpenSSL, MySQL)
-      - xLib (https://bitbucket.org/skynowa/xlib/overview)
+      - xLib (https://github.com/skynowa/xLib)
 
 09/2007 - 11/2010: **UNIX Group** ([https://yug.com.ua/](https://yug.com.ua/))
 
