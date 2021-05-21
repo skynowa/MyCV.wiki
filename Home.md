@@ -106,7 +106,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
     - Skills with databases (SQLite, MySQL)
     - Skills in working with PKCS #11, encryption algorithms OpenSSL (RSA, AES, Blowfish)
     - Experience in porting applications 32bit/64bit, Unix/Windows platforms
-    - Development using Qt 4/5 (core, widgets, database, network, IPC, MT, serial ports)
+    - Development using Qt 4/5
     - CUDA (thrust)
     - Unit testing (GTest, CppTest) and TDD
     - Experience with build (Make, CMake, CPack, GCC, MinGW, Clang, pkg-config, vcpkg),
