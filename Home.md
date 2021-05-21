@@ -14,7 +14,7 @@
 
 ### Objective
 
-    C/C++ Developer (Linux, FreeBSD, Solaris, Android NDK)
+    C/C++ Developer (Linux, FreeBSD, Solaris)
 
 ## Work Experience
 
@@ -116,8 +116,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
     - Bug tracking systems (Jira, Redmine, Assembla, Bugzilla)
     - Familiarity with version control systems (Git, SVN), hooks
     - Bash, Python scripting
-    - Experience with Unix environments: FreeBSD, Red Hat/CentOS, Debian/Ubuntu, Solaris,
-      Android
+    - Experience with Unix environments: FreeBSD, Red Hat/CentOS, Debian/Ubuntu, Solaris
     - Writing documentation (Doxygen, Markdown)
 
 ## Tools
