@@ -124,7 +124,7 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
 
 ## Tools
 
-    VS Code, Eclipse, CodeLite, Vim, Sublime
+    VS Code, Eclipse, Vim
 
 ## Qt tools
 
