@@ -28,10 +28,12 @@ From 05/2013 until now: **Booked.net** ([https://www.booked.net/](https://www.bo
       - implement site modules, services, WEB APIs
       - develop internal C++ library (filesystem, MySQL, CURL, Redis, REST API wrappers)
       - porting FreeBSD to Linux x86_64 code
+      - bugs fixing
       - static code analyzers, Git hooks
       - scripting (bash, python, make, CMake, JS)
       - code reviews
       - knowledge sharing
+      - mentoring
 
     Technologies:
       - C++11/14/17, STL, POSIX
