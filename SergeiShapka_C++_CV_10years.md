@@ -1,1 +1,1 @@
-/home/skynowa/Projects/MyCV.wiki/Home.md
+./Home.md
