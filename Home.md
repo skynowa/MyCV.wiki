@@ -1,4 +1,4 @@
-# Sergei Shapka
+# Sergei Shapka ![GitHub Watchers](https://img.shields.io/github/watchers/skynowa/MyCV.wiki)
 
 ## Personal Information
 
