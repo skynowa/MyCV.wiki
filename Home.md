@@ -8,9 +8,8 @@
     Nationality:    Ukrainian
     Address:        Ukraine, Kiev
     Mobile:         +38 (066) 558-03-03
-    Email:          skynowa@gmail.com
-    Skype:          skynowa777
-    LinkedIn:       https://www.linkedin.com/in/sergei-shapka-82189a53
+    Email:          [skynowa@gmail.com](skynowa@gmail.com)
+    LinkedIn:       [https://www.linkedin.com/in/sergei-82189a53/](https://www.linkedin.com/in/sergei-82189a53/)
 
 ### Objective
 
