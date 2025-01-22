@@ -27,9 +27,9 @@ C/C++ Developer (Unix / Windows)
 
 `From 05/2013` until now: **Booked.net** ([https://www.booked.net/](https://www.booked.net/))
 
-Position: C++ developer (Linux, FreeBSD)
+`Position`: C++ developer (Linux, FreeBSD)
 
-Projects: Development and supporting WEB server for hotel reservations
+`Projects`: Development and supporting WEB server for hotel reservations
 
 Responsibilities:
 
@@ -51,22 +51,22 @@ Technologies:
 
 `06/2012 - 05/2013`: **Wifi-free** ([http://wifi-free.com/](http://wifi-free.com/)), full remote time
 
-Position: C/C++ developer (cross-platform)
+`Position`: C/C++ developer (cross-platform)
 
-Projects: VPN provider (Qt 4/5, POSIX, OpenSSL)
+`Projects`: VPN provider (Qt 4/5, POSIX, OpenSSL)
 
 `01/2012 - 05/2012`: **Kiev Software Factory, Ltd** ([https://ksftech.com/](https://ksftech.com/))
 
-Position: C/C++ developer (Linux, Solaris)
+`Position`: C/C++ developer (Linux, Solaris)
 
-Projects: Document Server for Internet (porting from Solaris x86 to Linux x86_64,
+`Projects`: Document Server for Internet (porting from Solaris x86 to Linux x86_64,
             write OS depended code, implement unit tests)
 
 `01/2011 - 01/2012`: **ExMedia Soft** ([http://exmediasoft.com](http://exmediasoft.com/))
 
-Position: C/C++ developer (FreeBSD, Linux)
+`Position`: C/C++ developer (FreeBSD, Linux)
 
-Projects:
+`Projects`:
 
 - Administrative CMS for DB (Qt, Boost, MySQL), reports
 - CGI scripts (ANSI C99, STL, cURL, PCRE, OpenSSL, MySQL)
@@ -74,9 +74,9 @@ Projects:
 
 `09/2007 - 11/2010`: **UNIX Group** ([https://yug.com.ua/](https://yug.com.ua/))
 
-Position: Middle C++ developer (Windows, Linux)
+`Position`: Middle C++ developer (Windows, Linux)
 
-Projects:
+`Projects`:
 
 - Accounting system of eToken Aladdin keys, PKCS#11
 - Cross-platform library xLib (Windows, Linux)
@@ -85,9 +85,9 @@ Projects:
 
 `07/2001 - 08/2007`: **TK-Textile**
 
-Position: Junior C++/VB/JS developer (Windows)
+`Position`: Junior C++/VB/JS developer (Windows)
 
-Projects: Database management
+`Projects`: Database management
 
 -----
 
