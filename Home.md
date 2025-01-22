@@ -49,7 +49,7 @@ Technologies:
 - LibXml2, cURL, MySQL, XSLT, JS/jQuery
 - Docker builds
 
-`06/2012` - 05/2013: **Wifi-free** ([http://wifi-free.com/](http://wifi-free.com/)), full remote time
+`06/2012 - 05/2013`: **Wifi-free** ([http://wifi-free.com/](http://wifi-free.com/)), full remote time
 
 Position: C/C++ developer (cross-platform)
 
