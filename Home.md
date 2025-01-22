@@ -1,5 +1,7 @@
 # Sergei Shapka ![GitHub Watchers](https://img.shields.io/github/watchers/skynowa/MyCV)
 
+[PDF CV](SergeiShapka_C++_CV_10years.pdf)
+
 ## Personal Information
 
 ```
