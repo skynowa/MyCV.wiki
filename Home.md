@@ -116,15 +116,14 @@ Kiev, Ukraine
 - Cross-platform development
 - Knowledge of STL, POSIX, BSD Sockets
 - Knowledge of internet protocols (TCP, UDP, HTTP, POP3, SMTP, CGI, SSH2)
-- WEB services (SOAP, REST)
-- Libraries Boost (Asio, Thread), libevent, cURL, OpenSSL
+- WEB services (REST APIs)
+- Libraries Boost (Asio, Thread) (?), libevent (?), cURL, OpenSSL
 - Experience with IPC, multithreading, daemons, signals, networking,
-    asynchronous communications, filesystem events
-- Skills with databases (SQLite, MySQL)
-- Skills in working with PKCS #11, encryption algorithms OpenSSL (RSA, AES, Blowfish)
+    asynchronous communications (?), filesystem events
+- Skills with databases (MySQL, SQLite)
+- Skills in working with PKCS#11, encryption algorithms OpenSSL (RSA, AES, Blowfish)
 - Experience in porting applications 32bit/64bit, Unix/Windows platforms
 - Development using Qt 4/5
-- CUDA (thrust)
 - Unit testing (GTest, CppTest) and TDD
 - Experience with build (Make, CMake, CPack, GCC, MinGW, Clang, pkg-config, Conan, Vcpkg),
     debugging toolchains (GDB, DDD, gprof)
@@ -132,10 +131,11 @@ Kiev, Ukraine
 - Distribution packages (RPM, DEB, NSIS, archive, OSX bundle)
 - HTML, CSS, XML, XPath, JSON, XSLT, JS (jQuery)
 - Docker, virtualization software (VMware, Virtual Box)
-- Bug tracking systems (Jira, Redmine, Assembla, Bugzilla)
+- Bug tracking systems (ClickUp, Jira)
 - Familiarity with version control systems (Git, SVN), hooks
 - Bash, Python scripting
 - Experience with Unix environments: FreeBSD, Red Hat/CentOS, Debian/Ubuntu, Solaris
+- Experience with Windows environments
 - Writing documentation (Doxygen, Markdown)
 
 ## Tools
