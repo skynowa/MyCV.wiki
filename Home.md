@@ -13,7 +13,7 @@
 
 ### Objective
 
-    C/C++ Developer (Linux, FreeBSD, Solaris)
+    C/C++ Developer (Unix / Windows)
 
 ## Work Experience
 
